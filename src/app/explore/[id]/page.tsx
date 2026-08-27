@@ -60,12 +60,12 @@ export default function ProductDetailPage({ params }: PageProps) {
     <AppShell>
       <PageHero
         eyebrow={`DESIGN / ${item.style.toUpperCase()}`}
-        title="Une création. Dix façons de la porter."
-        description="Ce design n'est pas une image figée. Il s'adapte à ton AIME®, doigt par doigt, avant de devenir ton set."
-        image={item.palette3[0]}
+        title={item.name}
+        description={item.description}
+        image={item.imagePath ?? visualAssets.editorialHands}
         imageAlt={`${item.name} — ${item.style}`}
-        label={item.name.toUpperCase()}
-        meta="Essayable sur ton profil"
+        label={item.finish + " · " + item.shape}
+        meta={item.price}
         compact
       />
       <div className="max-w-4xl mx-auto px-6 py-8">
